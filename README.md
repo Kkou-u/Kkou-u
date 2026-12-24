@@ -18,11 +18,6 @@ All projects use fictional data.
 
 Power Apps · Power Automate · Dataverse · JavaScript
 
-## Background
-
-BSc in Management Information Systems, Istanbul Gelisim University.
-Turkish (native) and English.
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/umur-karacor/)
