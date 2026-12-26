@@ -1,22 +1,36 @@
 # Umur Karaçör
 
-IT System Operations Executive in Istanbul. I work with Microsoft Power Platform,
-infrastructure operations and IT projects.
+IT System Operations Executive in Istanbul. I work on systems and infrastructure,
+Microsoft Power Platform and IT projects.
 
-## Selected projects
+## Featured: Infrastructure Health Dashboard
+
+[![Dashboard showing six servers and their alerts](https://raw.githubusercontent.com/Kkou-u/infra-health-dashboard/main/screenshot.png)](https://kkou-u.github.io/infra-health-dashboard/)
+
+**[Live demo](https://kkou-u.github.io/infra-health-dashboard/)** · [Source](https://github.com/Kkou-u/infra-health-dashboard)
+
+## Projects
 
 | Project | What it does |
 | --- | --- |
-| [Asset lifecycle on Power Platform](https://github.com/Kkou-u/power-platform-asset-lifecycle) | Design for tracking hardware from request to disposal with Power Apps, Dataverse and Power Automate |
-| [IT Operations Toolkit](https://github.com/Kkou-u/it-ops-toolkit) | PowerShell checks for disks, certificates, unused accounts and hardware age |
-| [Data Quality Checker](https://github.com/Kkou-u/data-quality-checker) | Validates CSV files against YAML rules and produces an HTML report |
-| [IT Project Playbook](https://github.com/Kkou-u/it-project-playbook) | Short templates for charters, risks, changes and incidents |
+| [Windows Server and AD Toolkit](https://github.com/Kkou-u/windows-ad-toolkit) | PowerShell for joiners and leavers, with server notes |
+| [Linux Sysadmin Scripts](https://github.com/Kkou-u/linux-sysadmin-scripts) | Health check, disk alert, backup and login report |
+| [IT Operations Toolkit](https://github.com/Kkou-u/it-ops-toolkit) | PowerShell checks for disks, certificates, accounts and hardware age |
+| [Asset lifecycle on Power Platform](https://github.com/Kkou-u/power-platform-asset-lifecycle) | Design with Power Apps, Dataverse and Power Automate |
+| [SQL for System Administrators](https://github.com/Kkou-u/sql-for-sysadmins) | Simple queries for everyday infrastructure questions |
+| [Data Quality Checker](https://github.com/Kkou-u/data-quality-checker) | CSV validation against YAML rules |
+| [IT Project Playbook](https://github.com/Kkou-u/it-project-playbook) | Templates for charters, risks, changes and incidents |
 
 All projects use fictional data.
 
 ## Tools
 
-Power Apps · Power Automate · Dataverse · JavaScript
+Power Apps · Power Automate · Active Directory · SQL Server · Python · JavaScript
+
+## Background
+
+BSc in Management Information Systems, Istanbul Gelisim University.
+Turkish (native) and English.
 
 ## Contact
 
